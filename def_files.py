@@ -18,8 +18,3 @@ def divis(num_1: int, num_2: int):
     
     except ZeroDivisionError:
         return('Деление на ноль невозможно')
-    
-
-def end():
-    return('Ну и все тогда')
-
